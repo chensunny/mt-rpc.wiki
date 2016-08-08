@@ -194,8 +194,14 @@ A pluggable RPC microservice framework
 https://github.com/Netflix/Hystrix/wiki
 http://hot66hot.iteye.com/blog/2155036
 
+### 今日头条
+http://h2ex.com/1235
 
 ### protoc buffer序列化
 http://www.cnblogs.com/esingchan/p/3917368.html?utm_source=tuicool&utm_medium=referral
 
+### http2
+http://httpwg.org/specs/rfc7540.html
 
+###grpc
+http://www.grpc.io/
