@@ -205,3 +205,7 @@ http://httpwg.org/specs/rfc7540.html
 
 ###grpc
 http://www.grpc.io/
+
+## etcd
+http://www.infoq.com/cn/articles/etcd-interpretation-application-scenario-implement-principle
+
