@@ -190,6 +190,11 @@ https://github.com/micro/go-micro
 A pluggable RPC microservice framework  
  https://blog.micro.mu/2016/03/28/go-micro.html
 
+###Hystrix
+https://github.com/Netflix/Hystrix/wiki
+http://hot66hot.iteye.com/blog/2155036
+
+
 ### protoc buffer序列化
 http://www.cnblogs.com/esingchan/p/3917368.html?utm_source=tuicool&utm_medium=referral
 
