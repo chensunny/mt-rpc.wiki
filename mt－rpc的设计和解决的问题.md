@@ -18,7 +18,7 @@ logic－proxy可能在client内部实现，也可能是一个local proxy（php�
 这样代码生成方面，就可以实现飞主动式的嵌入
 
 ### 服务发现
-http://blog.csdn.net/zdy0_2004/article/details/48463805
+http://blog.csdn.net/zdy0_2004/article/details/48463805  
 参考Dubbo等框架，比较流行的是使用zk和consul，但是基于我们部门对golang和etcd的运营情况，我们选择ectd作为配置中心
 。从运维和可控层面会有比较高的优势。
 服务发现我们采用etcd作为同一个的注册和配置中心，通过etcd的ttl实现服务的心跳，同时采用etcd作为统一的配置中心，
