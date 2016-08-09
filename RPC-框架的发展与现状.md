@@ -5,7 +5,7 @@ RPC（Remote Procedure Call）是一种远程调用协议，简单地说就是�
 
 
 
-#### RPC 与其它远程调用方式比较
+### RPC 与其它远程调用方式比较
 
 RPC 与 HTTP、RMI、Web Service 都能完成远程调用，但是实现方式和侧重点各有不同。
 
