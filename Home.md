@@ -7,3 +7,4 @@
 5. [mtcro－rpc框架的设计和解决的问题](https://github.com/chensunny/mt-rpc/wiki/mtrco-%EF%BC%8Drpc%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%92%8C%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98)
 6. [整体组件](https://github.com/chensunny/mt-rpc/wiki/%E6%95%B4%E4%BD%93%E7%BB%84%E4%BB%B6)
 7. [概要设计](https://github.com/chensunny/mt-rpc/wiki/%E6%A6%82%E8%A6%81%E8%AE%BE%E8%AE%A1)
+8. [接入设计](https://github.com/chensunny/mt-rpc/wiki/%E6%8E%A5%E5%85%A5%E8%AE%BE%E8%AE%A1)
