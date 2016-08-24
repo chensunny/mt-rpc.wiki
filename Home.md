@@ -8,4 +8,4 @@
 6. [整体组件](https://github.com/chensunny/mt-rpc/wiki/%E6%95%B4%E4%BD%93%E7%BB%84%E4%BB%B6)
 7. [概要设计](https://github.com/chensunny/mt-rpc/wiki/%E6%A6%82%E8%A6%81%E8%AE%BE%E8%AE%A1)
 8. [下线策略](https://github.com/chensunny/mt-rpc/wiki/%E6%9C%8D%E5%8A%A1%E4%B8%8B%E7%BA%BF%E7%AD%96%E7%95%A5)
-9. [接入设计](https://github.com/chensunny/mt-rpc/wiki/%E6%8E%A5%E5%85%A5%E8%AE%BE%E8%AE%A1)
+9. [元数据设计的调研](https://github.com/chensunny/mt-rpc/wiki/%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF%E7%BB%84%E7%BB%87)
